@@ -1,5 +1,7 @@
 import type { LookbookArticle } from '@/components/ui/fashion-lookbook';
 
+const ASSET_BASE = 'https://cdn.jsdelivr.net/gh/sayevvv/fit-showcase-component@main/public/assets';
+
 export const DEMO_ARTICLES: LookbookArticle[] = [
   {
     id: 'look-01',
@@ -18,8 +20,8 @@ export const DEMO_ARTICLES: LookbookArticle[] = [
     material: 'Brushed cotton fleece & heavyweight cotton twill',
     fit: 'Boxy cropped jacket over relaxed wide-leg cut',
     sizes: ['S', 'M', 'L', 'XL'],
-    image: '/assets/look-01.png',
-    video: '/assets/look-01.mp4',
+    image: `${ASSET_BASE}/look-01.png`,
+    video: `${ASSET_BASE}/look-01.mp4`,
     cropPosition: 'center 10%',
     startTime: 2,
   },
@@ -40,8 +42,8 @@ export const DEMO_ARTICLES: LookbookArticle[] = [
     material: 'Stretch cotton poplin & 13oz enzyme-washed denim',
     fit: 'Tailored waist shirting with full-length puddled drape',
     sizes: ['S', 'M', 'L', 'XL'],
-    image: '/assets/look-02.png',
-    video: '/assets/look-02.mp4',
+    image: `${ASSET_BASE}/look-02.png`,
+    video: `${ASSET_BASE}/look-02.mp4`,
     cropPosition: 'center 10%',
     startTime: 2,
   },
@@ -62,8 +64,8 @@ export const DEMO_ARTICLES: LookbookArticle[] = [
     material: 'Fine-rib modal jersey & heavyweight vintage-washed denim',
     fit: 'Close-fit top contrasted with baggy straight-wide leg',
     sizes: ['S', 'M', 'L', 'XL'],
-    image: '/assets/look-03.png',
-    video: '/assets/look-03.mp4',
+    image: `${ASSET_BASE}/look-03.png`,
+    video: `${ASSET_BASE}/look-03.mp4`,
     cropPosition: 'center 10%',
     startTime: 2,
   },
@@ -84,8 +86,8 @@ export const DEMO_ARTICLES: LookbookArticle[] = [
     material: 'Combed cotton jersey & 14oz whiskered indigo denim',
     fit: 'Fitted upper silhouette with oversized below-knee shorts',
     sizes: ['S', 'M', 'L', 'XL'],
-    image: '/assets/look-04.png',
-    video: '/assets/look-04.mp4',
+    image: `${ASSET_BASE}/look-04.png`,
+    video: `${ASSET_BASE}/look-04.mp4`,
     cropPosition: 'center 10%',
     startTime: 2,
   },
